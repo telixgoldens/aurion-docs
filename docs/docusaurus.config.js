@@ -21,7 +21,7 @@ const config = {
       title: "AURION",
       items: [
         { to: "/", label: "Docs", position: "left" },
-        { href: "/docs/static/Aurion_Protocol_Whitepaper.pdf", label: "Whitepaper", position: "left" },
+        { href: "/Aurion_Protocol_Whitepaper.pdf", label: "Whitepaper", position: "left" },
         { href: "https://aurionprotocol.vercel.app", label: "Launch App", position: "right" }, 
       ],
     },

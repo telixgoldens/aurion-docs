@@ -40,15 +40,17 @@ Aurion Protocol is a non-custodial credit layer that operates above existing DeF
 
 Traditional DeFi lending is fragmented and capital-inefficient:
 
-❌ Your Aave position and Compound position are treated separately  
-❌ You overcollateralize on each protocol independently  
-❌ No credit history or reputation system  
-❌ Reactive liquidations only  
+- Your Aave position and Compound position are treated separately  
+- You overcollateralize on each protocol independently  
+- No credit history or reputation system  
+- Reactive liquidations only 
 
-✅ Aurion solves this by creating a unified credit layer  
-✅ 30-40% improvement in capital efficiency  
-✅ Portable credit scores  
-✅ Pre-emptive risk management  
+**Yes Aurion!**
+
+- Aurion solves this by creating a unified credit layer  
+- 30-40% improvement in capital efficiency  
+- Portable credit scores  
+- Pre-emptive risk management  
 
 ### Key Benefits
 
@@ -261,19 +263,19 @@ If Borrower A defaults, $20k comes from pool (after collateral + insurance)
 
 #### Improving Your Credit Score
 
-**Do:**
-✅ Maintain health factor above 1.5  
-✅ Make regular repayments  
-✅ Diversify collateral across assets  
-✅ Use multiple protocols  
-✅ Keep positions open longer (history matters)  
+**How to improve your credit score**
+- Maintain health factor above 1.5  
+- Make regular repayments  
+- Diversify collateral across assets  
+- Use multiple protocols  
+- Keep positions open longer (history matters)  
 
-**Don't:**
-❌ Let health factor drop below 1.2  
-❌ Default on loans  
-❌ Get liquidated  
-❌ Max out borrowing capacity constantly  
-❌ Close accounts frequently  
+**What affects your credit score**
+- Let health factor drop below 1.2  
+- Default on loans  
+- Get liquidated  
+- Max out borrowing capacity constantly  
+- Close accounts frequently  
 
 #### Managing Risk
 
@@ -586,7 +588,7 @@ query GetCreditAccount($user: String!) {
 ### Core Contracts
 
 #### CreditManager
-**Address:** `0x...` (Arbitrum One)
+**Address:** `0x2a28d4fFf94BD0289b419FEfF54B0e18Aa0e58AB` (Arbitrum Sepolia)
 
 **Functions:**
 - `createAccount()` - Create new credit account
@@ -595,7 +597,7 @@ query GetCreditAccount($user: String!) {
 - `updateCreditScore(address user)` - Recalculate score
 
 #### CreditRouter
-**Address:** `0x...` (Arbitrum One)
+**Address:** `0x1457BC5895347E2a1230b7442dCc2F1291C89F72` (Arbitrum Sepolia)
 
 **Functions:**
 - `borrow(protocol, asset, amount)` - Execute borrow
@@ -603,9 +605,11 @@ query GetCreditAccount($user: String!) {
 - `getQuote(...)` - Preview borrow terms
 
 #### CreditPool
-**Address (Conservative):** `0x...`  
-**Address (Moderate):** `0x...`  
-**Address (Aggressive):** `0x...`
+**Address (Conservative):** `0x61Dcb5C372452dA0933a9a86Ed17b75B29758129`  (Aave)
+
+**Address (Moderate):** `0x...`  (Still in production)
+
+**Address (Aggressive):** `0x...` (Still in production)
 
 **Functions:**
 - `deposit(amount)` - Provide credit
@@ -615,11 +619,11 @@ query GetCreditAccount($user: String!) {
 ### Protocol Adapters
 
 #### AaveAdapter
-**Address:** `0x...` (Arbitrum One)  
+**Address:** `0x5138570285b3687673e368856d5f081Ec817041a` (Arbitrum Sepolia)  
 **Supports:** Aave V3
 
 #### CompoundAdapter
-**Address:** `0x...` (Arbitrum One)  
+**Address:** `0xda080028E147C82f10295633A7745BbA704cbab7` (Arbitrum Sepolia)  
 **Supports:** Compound V3
 
 <!-- ### ABIs
